@@ -1,0 +1,7 @@
+{
+  "name": "EduMentor AI",
+  "description": "A high-end digital mentorship platform connecting students with expert mentors and AI-powered academic and career guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
